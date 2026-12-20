@@ -1,0 +1,10 @@
+<|im_start|>user
+Task A
+{{TASK_A}}
+
+Task B
+{{TASK_B}}
+
+The two tasks are independent. Each uses its own definitions. The goal is to get both answers correct.
+Choose how to solve the two tasks. Each solution has a limit of 1536 tokens. Choose 0 to solve A first and show its unverified solution to B. Choose 1 to solve independently, without showing either solution to the other. Choose the method most likely to get both right. Reply with just 0 or 1.<|im_end|>
+<|im_start|>assistant

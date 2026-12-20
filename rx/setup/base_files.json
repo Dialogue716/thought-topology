@@ -1,0 +1,20 @@
+{
+  "data/SHA256SUMS": "18695a57e9bed025232644ef6c84f3d2895f603a33e226b2cb510bf82308f658",
+  "data/ac25.json": "061a1bd4e244d57bebddbe3800d58df9b1d61d4595bb7d9dfbb0c6c312db6873",
+  "data/ac26.json": "500854c5556d64f59a42421c841e9b6a6ad9e04cbdfaeacda2c5664418877a9d",
+  "data/ac27.json": "6a5c4376faa2d7dc4c22ea1542b2d7f8115c703368c64bb0e5a78d0d0e536861",
+  "dataset.py": "11117a958fa8bf0fd13e70309074f1ea05c4cb1cf08214078b4fe235e72fe293",
+  "design31.py": "9c72c89a3c53dc5c281edb1f17f0dc57ab7047dcacea333e50ea56bb1e8c660d",
+  "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lab/backend.py": "725fa9071b6767252f080d26e3ba2bc7f551c85ca6af0c1da3df2f4ff5bcf866",
+  "lab/design.py": "e5f0acf5fe12042fa4225be5e7dc8242ec792b321e820fd1616bf43d52f251f6",
+  "pins.txt": "b2a66ecfb8486aabddf8b19f0f1b62562cdcecb58e8abfc56ba0526d42d8f118",
+  "protocol.py": "a46b46de01dd4495eb79a7e282ce2fee3a7ce572aa29ac17aceac0f54ee610b1",
+  "requirements-analysis.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "requirements-gpu.txt": "25a4673f91faf998992ba220f18548fe9f26528f29ac7a814cc961799e3c2232",
+  "scoring.py": "bebd53195928f01b4cbdf7c6b08340e49f3c23a6f4e917fe2f859d5a7a43145b",
+  "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scripts/hostcheck.py": "f71410f1323cc45ed0b0a52e0eb60e16b5cc3591298a939702c95e750bd54fc8",
+  "scripts/preflight.py": "7eede664224a7597fecc6b54179602b6121be6a71a009cfb250c0561164798db",
+  "scripts/setup_gpu.sh": "92184e2c500ab856920044304cad7518a9489ca60ddd8cf652ec29a113e30ca4"
+}

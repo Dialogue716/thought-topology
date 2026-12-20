@@ -1,0 +1,6 @@
+contrast,excluded,n,sources,shorter,longer,tied,sum_tail,median_tail,mean_tail,mean_through_match,mean_total,p
+BF-BL,,22,6,16,2,4,-3648,-6.0,-165.8181818182,6.7272727273,-159.0909090909,0.0625
+BF-BL,tree_leaves power_residue,14,4,9,2,3,-166,-2.0,-11.8571428571,-39,-50.8571428571,0.25
+BF-B0,,25,8,14,3,8,-2872,-2,-114.88,-23.32,-138.2,0.078125
+BF-B0,tree_leaves power_residue,17,6,9,3,5,-145,-2,-8.5294117647,-95.0588235294,-103.5882352941,0.1875
+BF-B0,power_residue,21,7,10,3,8,-147,0,-7,-70.7142857143,-77.7142857143,0.15625

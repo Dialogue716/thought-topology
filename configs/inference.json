@@ -1,0 +1,98 @@
+{
+  "adapters": [],
+  "engine": {
+    "dtype": "bfloat16",
+    "enable_prefix_caching": false,
+    "enforce_eager": false,
+    "generation_config": "vllm",
+    "gpu_memory_utilization": 0.9,
+    "logprobs_mode": "processed_logprobs",
+    "max_model_len": 20480,
+    "max_num_seqs": 4,
+    "seed": 43971,
+    "tensor_parallel_size": 1
+  },
+  "eos": 151645,
+  "external_head": {
+    "features": [
+      "bias",
+      "load_A",
+      "load_B",
+      "cue_overlap",
+      "adjacent_overlap",
+      "bigram_overlap"
+    ],
+    "full_batch_steps": 96,
+    "l2": 0.04,
+    "learning_rate": 0.8,
+    "seeds": [
+      94391,
+      196613,
+      541349
+    ]
+  },
+  "model": "bigai-NPR/NPR-4B",
+  "model_assets_sha256": {
+    "added_tokens.json": "377f9f2fe33c2b00c72e809790ea714b3b69b7fd3b2138739b070bb266ef08aa",
+    "chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+    "config.json": "1eaba1cc9187c196166c5e4bea4f118fb20e81e62f77acaff1608d7497e0aee4",
+    "generation_config.json": "431c20b9a6b93a1e8bbb1f4725aa052fbbe2409e34335f0ff3b241ec4754a229",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model-00001-of-00004.safetensors": "ec28e8ec57f91e81706107686f9d073669aaea3794d38fdce956f799551f9089",
+    "model-00002-of-00004.safetensors": "805d6f2d53c6dc5a400456fdc8fd91b63a65bb331dce9486460b597f6a023b2e",
+    "model-00003-of-00004.safetensors": "6350e907ecdbdcff15c9be4cb4370939b155b8f4f5533dd8b148b80d3adfb89c",
+    "model-00004-of-00004.safetensors": "6b2b540436b3e32386022f80e01294aee85a0bda321e4f9f635fabea89167068",
+    "model.safetensors.index.json": "40bcb6cef4e035638f822e8d611724d443f4a2f6c3a674b57b3be15805e3728c",
+    "special_tokens_map.json": "d69174d52e516f8b424c81dc40802b62aee46e61088c8ce723b4331d9d7594ca",
+    "tokenizer.json": "2622ade3008b8c240c43108ba5972470c13162a8abaf393295d34250d78d6a81",
+    "tokenizer_config.json": "a1af0439b6e197d330ba753e36e534a935ad4916ddce9f1eda89d3b03d1dda98",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "multiprocessing": false,
+  "quantization": null,
+  "revision": "4e108aa0b95103716e4a914ce2323f53bb68e048",
+  "sampling": {
+    "AC28_long_cap": 2048,
+    "AC28_pair_budget": 3072,
+    "control": {
+      "allowed_token_ids": [
+        15,
+        16
+      ],
+      "ignore_eos": false,
+      "include_stop_str_in_output": false,
+      "logprobs": 2,
+      "max_tokens": 1,
+      "n": 1,
+      "repetition_penalty": 1.0,
+      "skip_special_tokens": false,
+      "spaces_between_special_tokens": false,
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    "defaults": {
+      "detokenize": true,
+      "frequency_penalty": 0,
+      "min_p": 0,
+      "min_tokens": 0,
+      "presence_penalty": 0,
+      "top_k": "disabled"
+    },
+    "solver": {
+      "ignore_eos": false,
+      "include_stop_str_in_output": false,
+      "max_tokens": 1536,
+      "n": 1,
+      "repetition_penalty": 1.0,
+      "skip_special_tokens": false,
+      "spaces_between_special_tokens": false,
+      "temperature": 1.0,
+      "top_p": 0.7
+    }
+  },
+  "template": {
+    "add_generation_prompt": true,
+    "enable_thinking": false
+  },
+  "vllm_v1": true
+}

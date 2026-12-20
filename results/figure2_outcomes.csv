@@ -1,0 +1,10 @@
+group,arm,n,correct,cutoff_match,cutoff_no_match,wrong,matched_hits,median_tail
+all,B0,64,28,7,28,1,28,22.5
+all,BL,64,22,11,29,2,22,32.5
+all,BF,64,31,8,25,0,30,8.0
+near,B0,32,18,1,12,1,18,32.5
+near,BL,32,18,0,13,1,18,104.0
+near,BF,32,22,1,9,0,22,17.0
+far,B0,32,10,6,16,0,10,15.5
+far,BL,32,4,11,16,1,4,10.5
+far,BF,32,9,7,16,0,8,8.0

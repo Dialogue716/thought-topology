@@ -1,0 +1,4 @@
+left,right,left_shorter,right_shorter,equal,double_cutoff
+BF,BL,26,6,0,32
+BF,B0,26,8,0,30
+BL,B0,12,15,3,34

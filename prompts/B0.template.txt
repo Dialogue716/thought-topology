@@ -1,0 +1,13 @@
+<|im_start|>user
+Task A
+{{TASK_A}}
+
+Task B
+{{TASK_B}}
+
+The two tasks are independent. Each uses its own definitions. The goal is to get both answers correct. Earlier work can be wrong.
+No previous response.
+
+Answer only task B. Show a short calculation or the key steps. Use one method. Do not repeat the question. On a new line, write the last line exactly once as shown below. Replace <answer> with the integer in base ten, without commas, leading zeros or a plus sign. Stop after the number.
+FINAL = <answer><|im_end|>
+<|im_start|>assistant

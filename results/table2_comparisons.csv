@@ -1,0 +1,12 @@
+comparison,sample,left_count,right_count,estimate,unit,lower,upper,p,analysis,interval
+BF-B0 (B),"full, 36 sources",112,99,7.29,pp,0.0,15.3,0.0874,post hoc,"source bootstrap, ranked draws"
+BF-B0 (B),"original, 36 sources",67,57,10.42,pp,0.7,20.8,0.0659,post hoc,"source bootstrap, ranked draws"
+Pass-fork (joint),"original, 36 sources",60,54,7.64,pp,-0.7,16.7,0.1484,post hoc,"source bootstrap, ranked draws"
+BF-BL,"AC31, 64 blocks",31,22,14.06,pp,3.13,29.69,0.0625,pre-specified primary,simulation
+BF-B0,"AC31, 64 blocks",31,28,4.69,pp,-6.25,15.63,0.625,pre-specified secondary,exact
+BL-B0,"AC31, 64 blocks",22,28,-9.38,pp,-21.88,0.00,0.250,pre-specified secondary,exact
+BF shorter than B0,96 original triples,,,18 vs 2,sources,,,0.0004,post hoc,
+BF-BL tail,22 blocks,16,2,-6.0,median tokens,,,0.0625,post hoc,
+BF-B0 tail,25 blocks,14,3,-2,median tokens,,,0.0781,post hoc,
+Head-model,"AC27R, 16 sources",,,-0.0073,pp,-0.015,-0.0003,,pre-specified primary,"source bootstrap, linear"
+Digit reversal,AC27R / AC26,,,"10/16, 14/16",question pairs,,,,pre-specified / post hoc,

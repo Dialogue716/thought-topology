@@ -1,0 +1,17 @@
+# Optional local inference only. Direct pins from the experiment environment.
+# Linux x86_64, CPython 3.12, CUDA 12.8. No extra packages for CPU analysis.
+numpy==2.2.6
+vllm==0.10.2
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+xformers==0.0.32.post1
+transformers==4.55.4
+tokenizers==0.21.4
+huggingface-hub==0.34.4
+safetensors==0.6.2
+numba==0.61.2
+setuptools==79.0.1
+openai==1.102.0
+Jinja2==3.1.6
+MarkupSafe==3.0.4

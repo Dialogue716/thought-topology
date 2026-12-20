@@ -1,0 +1,131 @@
+{
+ "card_version": 1,
+ "status": "complete",
+ "run": {
+  "run_id": "dab7e58bf70b4f90b1572d39f94ec8a7",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_kind": "A100",
+  "cap": 4096,
+  "started_sgt": "2026-12-20T01:37:03+08:00",
+  "calls": 720,
+  "planned_calls": 720,
+  "blocks": 256,
+  "planned_blocks": 256,
+  "sources": 36,
+  "stopped": null,
+  "output_tokens": 1360518,
+  "generation_seconds": 15156.6,
+  "tokens_per_second": 89.76,
+  "plan_sha256": "7d8bb473682d325b6cb9546e3632ac3779b53cc52a128ef3851f95d750fc1e13",
+  "review_sha256": "d4d64ee3099940366cdca5260c9af7c612f9df2962086a9dae1bce9a5b04d0b8",
+  "summary_file_sha256": "265e8d4d836a824f4648f62a2a609d67db47ed7a94cb1a58ca265984519f2ae7",
+  "receipt_root": "2845ed06ecaf6676863b82937568c4b0c82d2a64dd64217202d8459c65461e91"
+ },
+ "read_at_tokens": 1536,
+ "calls_by_condition": {
+  "B0": 256,
+  "BL": 208,
+  "BF": 256
+ },
+ "hits_at_1536": {
+  "B0": 115,
+  "BL": 94,
+  "BF": 149
+ },
+ "finished_by_1536": {
+  "B0": 119,
+  "BL": 106,
+  "BF": 160
+ },
+ "cut_off_at_cap": {
+  "B0": 44,
+  "BL": 25,
+  "BF": 36
+ },
+ "primary_tests_prespecified": true,
+ "tests": [
+  {
+   "kind": "sooner",
+   "a": "BF",
+   "b": "B0",
+   "blocks": 256,
+   "sources": 36,
+   "ahead": 121,
+   "behind": 54,
+   "ties": 81,
+   "p": 4.4403518695191765e-07,
+   "p_holm": 1.332105560855753e-06,
+   "p_display": "<0.0001",
+   "p_holm_display": "<0.0001",
+   "verdict": "replicated on these tasks"
+  },
+  {
+   "kind": "correct",
+   "a": "BF",
+   "b": "B0",
+   "blocks": 256,
+   "sources": 36,
+   "ahead": 52,
+   "behind": 18,
+   "ties": 186,
+   "p": 5.849547318695842e-05,
+   "p_holm": 0.00011699094637391684,
+   "p_display": "<0.0001",
+   "p_holm_display": "0.0001",
+   "verdict": "replicated on these tasks"
+  },
+  {
+   "kind": "correct",
+   "a": "BF",
+   "b": "BL",
+   "blocks": 208,
+   "sources": 35,
+   "ahead": 40,
+   "behind": 13,
+   "ties": 155,
+   "p": 0.0002685401188191605,
+   "p_holm": 0.0002685401188191605,
+   "p_display": "0.0003",
+   "p_holm_display": "0.0003",
+   "verdict": "replicated on these tasks"
+  }
+ ],
+ "estimates_new_blocks": {
+  "BF-B0": {
+   "sources": 36,
+   "estimate_pp": 7.083333333333333,
+   "low_pp": 1.527777777777778,
+   "high_pp": 13.472222222222221,
+   "p": 0.031494140625,
+   "p_method": "exact",
+   "display": "+7.1 pp [+1.5, +13.5]",
+   "label": "descriptive; sources weighted equally; bootstrap over sources"
+  },
+  "BF-BL": {
+   "sources": 35,
+   "estimate_pp": 8.238095238095237,
+   "low_pp": 3.619047619047619,
+   "high_pp": 13.380952380952383,
+   "p": 0.00189208984375,
+   "p_method": "exact",
+   "display": "+8.2 pp [+3.6, +13.4]",
+   "label": "descriptive; sources weighted equally; bootstrap over sources"
+  },
+  "BL-B0": {
+   "sources": 35,
+   "estimate_pp": -2.0952380952380953,
+   "low_pp": -7.142857142857142,
+   "high_pp": 3.3333333333333326,
+   "p": 0.490234375,
+   "p_method": "exact",
+   "display": "-2.1 pp [-7.1, +3.3]",
+   "label": "descriptive; sources weighted equally; bootstrap over sources"
+  }
+ },
+ "forced_readouts": {
+  "usable": true,
+  "complete": true
+ },
+ "two_programs_agree": true,
+ "how_to_cite_in_text": "Exact two-sided sign tests over matched blocks, read at 1,536 output tokens, Holm step-down at 0.05 over the three tests; fixed in rx_plan.json before any RX34 call."
+}

@@ -1,0 +1,4 @@
+id,kind,a,b,blocks,sources,ahead,behind,tied,a_hits,b_hits,p,p_holm,p_display,p_holm_display,verdict
+P1,sooner,BF,B0,256,36,121,54,81,149,115,4.4403518695191765e-07,1.332105560855753e-06,<0.0001,<0.0001,replicated on these tasks
+P2,correct,BF,B0,256,36,52,18,186,149,115,5.849547318695842e-05,0.00011699094637391684,<0.0001,0.0001,replicated on these tasks
+P3,correct,BF,BL,208,35,40,13,155,121,94,0.0002685401188191605,0.0002685401188191605,0.0003,0.0003,replicated on these tasks

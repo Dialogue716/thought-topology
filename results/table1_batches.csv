@@ -1,0 +1,6 @@
+batch,purpose,sources,probes,solver_calls,output_cap
+AC25R,Training and development,12,24,96,1536
+AC26,Calibration,8,80,96,1536
+AC27R,Amended holdout,16,80,96,1536
+AC28,Budget follow-up,16,0,128,1536/2048
+AC31,Visibility follow-up,16,0,192,1536

@@ -1,0 +1,126 @@
+{
+  "AC31": {
+    "BF-B0": {
+      "share_pct": 94.8816155989,
+      "sources": [
+        "power_residue"
+      ],
+      "subtotal": -2725,
+      "total": -2872
+    },
+    "BF-BL": {
+      "share_pct": 95.4495614035,
+      "sources": [
+        "power_residue",
+        "tree_leaves"
+      ],
+      "subtotal": -3482,
+      "total": -3648
+    },
+    "bf_wins_with_bl_cutoff": 8,
+    "bf_wins_with_bl_stop": [
+      {
+        "B0": "30",
+        "BF": "85",
+        "BL": "30",
+        "source": "complex_product"
+      }
+    ],
+    "blocks": 64,
+    "call_orders": {
+      "B0/BF/BL": 10,
+      "B0/BL/BF": 11,
+      "BF/B0/BL": 11,
+      "BF/BL/B0": 11,
+      "BL/B0/BF": 10,
+      "BL/BF/B0": 11
+    },
+    "cutoffs": 108,
+    "cutoffs_with_match": 26,
+    "first_match_tail_tokens": 29779,
+    "misses": 111,
+    "output_tokens": 233881,
+    "tail_pct": 12.732543473
+  },
+  "AC31_bootstrap": {
+    "clusters": 16,
+    "draws": 10000,
+    "method": "paired linear percentile",
+    "scope": "descriptive resampling of observed families",
+    "seed": 3101,
+    "target": "BF minus BL",
+    "unit": "family"
+  },
+  "pilot_excluded": {
+    "changes": 4,
+    "forward": 2,
+    "n": 28,
+    "reverse": 2
+  },
+  "policy": {
+    "allocation_pp": 0.0136239915,
+    "bootstrap": {
+      "draws": 10000,
+      "method": "linear_percentile",
+      "scope": "descriptive_cluster_resampling_conditioned_on_frozen_policies",
+      "seed": 2701,
+      "unit": "source_with_all_folds"
+    },
+    "ci_pp": [
+      -0.0149818135,
+      -0.000326193
+    ],
+    "digit_minimum": 13,
+    "digits": {
+      "AC26": {
+        "n": 16,
+        "reversals": 14
+      },
+      "AC27R": {
+        "n": 16,
+        "reversals": 10
+      }
+    },
+    "head_minus_model_pp": -0.0073059542,
+    "movement_bound_pp": 0.1840743305,
+    "n_sources": 16,
+    "no_offsets_allocation_pp": -2.256964282,
+    "no_offsets_minus_head_pp": 2.7042728825,
+    "no_offsets_rate_pp": 4.9612371644,
+    "paired_observations": 32,
+    "passed": false,
+    "predictions_checked": 120,
+    "rate_pp": -0.0209299457,
+    "threshold_pp": 1.0,
+    "training_rows": 16,
+    "unequal_rewards": 3
+  },
+  "pooling": {
+    "a_cutoff": {
+      "B0": 3,
+      "BF": 7,
+      "n": 12
+    },
+    "bootstrap_draws": 20000,
+    "max_calls": 8,
+    "min_calls": 2,
+    "pool_seed": 3301,
+    "uniform_sources": 21
+  },
+  "workload": {
+    "distinct_sources": 36,
+    "roles": {
+      "A": 96,
+      "B": 512,
+      "C": 184
+    },
+    "tasks": 56,
+    "total": {
+      "batch": "Total",
+      "calls": 792,
+      "input_tokens": 216527,
+      "output_tokens": 617622,
+      "seconds": "22077.84"
+    }
+  }
+}

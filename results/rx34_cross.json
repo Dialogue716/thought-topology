@@ -1,0 +1,78 @@
+{
+ "cap": 4096,
+ "calls": 720,
+ "whole_blocks": 256,
+ "all_planned_calls_done": true,
+ "complete_flag_in_file": true,
+ "stopped": null,
+ "run_id": "dab7e58bf70b4f90b1572d39f94ec8a7",
+ "calls_by_condition": {
+  "B0": 256,
+  "BL": 208,
+  "BF": 256
+ },
+ "hits_at_1536": {
+  "B0": 115,
+  "BL": 94,
+  "BF": 149
+ },
+ "finished_by_1536": {
+  "B0": 119,
+  "BL": 106,
+  "BF": 160
+ },
+ "cut_off_at_cap": {
+  "B0": 44,
+  "BL": 25,
+  "BF": 36
+ },
+ "output_tokens": 1360518,
+ "generation_seconds": 15156.6,
+ "tokens_per_second": 89.76,
+ "primary": [
+  {
+   "kind": "sooner",
+   "a": "BF",
+   "b": "B0",
+   "blocks": 256,
+   "sources": 36,
+   "ahead": 121,
+   "behind": 54,
+   "a_hits": 149,
+   "b_hits": 115,
+   "p": 4.4403518695191765e-07,
+   "p_holm": 1.332105560855753e-06,
+   "verdict": "replicated on these tasks"
+  },
+  {
+   "kind": "correct",
+   "a": "BF",
+   "b": "B0",
+   "blocks": 256,
+   "sources": 36,
+   "ahead": 52,
+   "behind": 18,
+   "a_hits": 149,
+   "b_hits": 115,
+   "p": 5.849547318695842e-05,
+   "p_holm": 0.00011699094637391684,
+   "verdict": "replicated on these tasks"
+  },
+  {
+   "kind": "correct",
+   "a": "BF",
+   "b": "BL",
+   "blocks": 208,
+   "sources": 35,
+   "ahead": 40,
+   "behind": 13,
+   "a_hits": 121,
+   "b_hits": 94,
+   "p": 0.0002685401188191605,
+   "p_holm": 0.0002685401188191605,
+   "verdict": "replicated on these tasks"
+  }
+ ],
+ "descriptive_if_incomplete": null,
+ "review_sha256": "d4d64ee3099940366cdca5260c9af7c612f9df2962086a9dae1bce9a5b04d0b8"
+}

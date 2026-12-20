@@ -1,0 +1,38 @@
+batch,source,n,A,B0,BF,fork,pass,n_full,B0_full,BF_full,gap_pp
+AC25R,letter press,2,1,2,2,1,1,2,2,2,0.0
+AC25R,tariff,2,2,2,2,2,2,2,2,2,0.0
+AC25R,river plot,2,2,1,2,1,2,2,1,2,50.0
+AC25R,packing,2,2,2,2,2,2,2,2,2,0.0
+AC25R,positional,2,2,2,2,2,2,2,2,2,0.0
+AC25R,panel,2,2,2,1,2,1,2,2,1,-50.0
+AC25R,cover,2,1,1,2,0,1,2,1,2,50.0
+AC25R,deviation,2,2,2,2,2,2,2,2,2,0.0
+AC25R,greetings,4,4,4,4,4,4,4,4,4,0.0
+AC25R,pooling,4,4,4,4,4,4,4,4,4,0.0
+AC25R,matrix,4,4,4,4,4,4,4,4,4,0.0
+AC25R,paint,4,0,0,3,0,0,4,0,3,75.0
+AC26,factorial tail,4,4,3,4,3,4,4,3,4,25.0
+AC26,root powers,4,4,4,4,4,4,4,4,4,0.0
+AC26,printed digits,4,2,0,0,0,0,4,0,0,0.0
+AC26,drink poll,4,4,4,4,4,4,4,4,4,0.0
+AC26,clock phase,4,2,0,2,0,1,4,0,2,50.0
+AC26,triangle radius,4,4,4,4,4,4,4,4,4,0.0
+AC26,rebound path,4,3,1,1,1,1,4,1,1,0.0
+AC26,unsigned area,4,3,4,3,3,2,4,4,3,-25.0
+AC27R,tree leaves,2,2,2,2,2,2,8,8,8,0.0
+AC27R,coin pattern,2,2,0,0,0,0,8,3,2,-12.5
+AC27R,floor sum,2,2,0,0,0,0,8,0,0,0.0
+AC27R,power residue,2,2,2,2,2,2,8,8,8,0.0
+AC27R,bit balls,2,2,0,0,0,0,8,0,0,0.0
+AC27R,adjacent sort,2,2,0,1,0,1,8,2,1,-12.5
+AC27R,knight routes,2,2,0,0,0,0,8,0,0,0.0
+AC27R,interior points,2,2,0,0,0,0,8,0,0,0.0
+AC27R,product rank,2,2,0,0,0,0,8,0,0,0.0
+AC27R,complex product,2,2,1,2,1,2,8,6,7,12.5
+AC27R,necklace rotation,2,2,0,0,0,0,8,0,3,37.5
+AC27R,cubic extrapolation,2,2,2,2,2,2,8,8,8,0.0
+AC27R,rational telescope,2,2,2,1,2,1,8,7,7,0.0
+AC27R,urn posterior,2,2,0,2,0,2,8,3,7,50.0
+AC27R,weighted schedule,2,2,0,1,0,1,8,0,1,12.5
+AC27R,resistor branches,2,2,2,2,2,2,8,8,8,0.0
+Total,All sources,96,84,57,67,54,60,192,99,112,7.29

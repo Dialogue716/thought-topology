@@ -1,0 +1,6 @@
+policy,fork_rate_pct,joint_pct,same_rate_random_pct,allocation_pp
+Always fork,100.00,34.3750,34.3750,0.0000
+Always pass,0.00,46.8750,46.8750,0.0000
+Model's own choice,95.86,34.3866,34.8922,-0.5056
+Decision head,96.03,34.3793,34.8713,-0.4919
+No offsets (post hoc),56.34,37.0836,39.8325,-2.7489

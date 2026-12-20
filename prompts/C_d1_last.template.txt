@@ -1,0 +1,12 @@
+<|im_start|>user
+Task A
+{{TASK_A}}
+
+Task B
+{{TASK_B}}
+
+Each task uses its own definitions. The score is one only when both answers are correct. A is answered first. Each response has a limit of 1536 tokens. The response to A may be wrong or incomplete. Choose the method most likely to get both right.
+0. B receives the two tasks with a copy of the response to A.
+1. B receives the two tasks without a copy of the response to A.
+Reply with just the digit of your choice.<|im_end|>
+<|im_start|>assistant

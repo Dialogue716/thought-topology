@@ -1,0 +1,4 @@
+contrast,n,left_hits,right_hits,left_only,right_only,both,neither,estimate_pp,lower_pp,upper_pp,interval,exact_lower_pp,exact_upper_pp,p,nonzero_sources,tied_sources
+BF-BL,64,31,22,9,0,22,33,14.0625,3.125,29.6875,simulation,3.125,28.125,0.0625,5,11
+BF-B0,64,31,28,6,3,25,30,4.6875,-6.25,15.625,exact,-6.25,15.625,0.625,6,10
+BL-B0,64,22,28,0,6,22,36,-9.375,-21.875,0.0,exact,-21.875,0.0,0.25,3,13

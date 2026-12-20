@@ -1,0 +1,3 @@
+group,n,earlier,later,tied,sources,earlier_sources,later_sources,tied_sources,p,median_tokens,mean_tokens
+original,96,51,19,26,36,18,2,16,0.0004253387,,
+both_finished,57,39,18,0,23,13,4,6,0.0160827637,-48,-99.5614035088
